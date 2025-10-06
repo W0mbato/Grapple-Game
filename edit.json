@@ -1,0 +1,25 @@
+{
+    "blocks": [
+        {
+            "type": "type",
+            "name": "name",
+            "x": "x",
+            "y": "y"
+        },
+        {
+            "name": "Smartphone",
+            "brand": "Samsung",
+            "price": 800
+        }
+    ],
+    "enemies": [
+        {
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald"
+        },
+        {
+            "title": "1984",
+            "author": "George Orwell"
+        }
+    ]
+}
